@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 916" width="960" height="916" role="img" aria-labelledby="title description" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Travel agent evaluations</title>
+  <desc id="description">The agent plans, selects tools and checks in-memory fares and reservations for five versions of a NYC to Paris request. Three conversations test whether the booking desk handles a layover preference, a corrected code and a seat change. Both paths feed one JSON report. The verified flag checks the booking record independently.</desc>
+  <rect x="1" y="1" width="958" height="914" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="269" y="25" width="422" height="59" rx="30" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <path d="M312 66l9 -12 -9 -13 5 -1 13 10 12 -3q7 -1 8 3t-7 6l-13 2 -13 12z" stroke="#137c76" stroke-width="1.8" fill="#137c76"/>
+  <text x="510" y="63" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">Travel agent evaluations</text>
+  <path d="M436 84 V103 Q436 115 422 115 H259 Q245 115 245 127 V136" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(245 146)"/>
+  <path d="M524 84 V103 Q524 115 538 115 H701 Q715 115 715 127 V136" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(715 146)"/>
+  <text x="245" y="183" font-size="29" font-weight="700" text-anchor="middle" fill="#57e0cb">Five booking runs</text>
+  <text x="715" y="183" font-size="29" font-weight="700" text-anchor="middle" fill="#8eb5ff">Three conversations</text>
+  <text x="245" y="217" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Replay one NYC to Paris request.</text>
+  <text x="715" y="217" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Test three multi-turn scenarios.</text>
+  <text x="245" y="252" font-size="19" font-weight="600" text-anchor="middle" fill="#57e0cb">Plan → Select tools → Check fares</text>
+  <text x="715" y="252" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">Traveler ↔ Simulated booking desk</text>
+  <g transform="translate(0 36)">
+  <text x="72" y="262" font-size="19" font-weight="500" text-anchor="start" fill="#c0cfe2">Direct</text>
+  <rect x="195" y="250" width="179" height="12" rx="6" fill="#213e44" stroke="none" stroke-width="1.6"/>
+  <rect x="195" y="250" width="59.6667" height="12" rx="6" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <text x="407" y="262" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">3</text>
+  <text x="72" y="296" font-size="19" font-weight="500" text-anchor="start" fill="#c0cfe2">Retries</text>
+  <rect x="195" y="284" width="179" height="12" rx="6" fill="#213e44" stroke="none" stroke-width="1.6"/>
+  <rect x="195" y="284" width="179" height="12" rx="6" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <text x="407" y="296" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">9</text>
+  <text x="72" y="330" font-size="19" font-weight="500" text-anchor="start" fill="#c0cfe2">Shortcut</text>
+  <rect x="195" y="318" width="179" height="12" rx="6" fill="#213e44" stroke="none" stroke-width="1.6"/>
+  <text x="407" y="330" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">0</text>
+  <text x="72" y="364" font-size="19" font-weight="500" text-anchor="start" fill="#c0cfe2">Wrong city</text>
+  <rect x="195" y="352" width="179" height="12" rx="6" fill="#213e44" stroke="none" stroke-width="1.6"/>
+  <rect x="195" y="352" width="59.6667" height="12" rx="6" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <text x="407" y="364" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">3</text>
+  <text x="72" y="398" font-size="19" font-weight="500" text-anchor="start" fill="#c0cfe2">Wrong tool</text>
+  <rect x="195" y="386" width="179" height="12" rx="6" fill="#213e44" stroke="none" stroke-width="1.6"/>
+  <rect x="195" y="386" width="59.6667" height="12" rx="6" fill="#57e0cb" stroke="none" stroke-width="1.6"/>
+  <text x="407" y="398" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">3</text>
+  <text x="245" y="435" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">Tool calls per run</text>
+  <rect x="577" y="244" width="325" height="42" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <path d="M600 285l-7 9 21 -9" stroke="#456ca6" stroke-width="1.6" fill="#192e4e"/>
+  <text x="550" y="272" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">01</text>
+  <text x="739" y="272" font-size="19" font-weight="500" text-anchor="middle" fill="#f1f5fc">Remember a layover preference</text>
+  <rect x="577" y="302" width="325" height="42" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <path d="M600 343l-7 9 21 -9" stroke="#456ca6" stroke-width="1.6" fill="#192e4e"/>
+  <text x="550" y="330" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">02</text>
+  <text x="739" y="330" font-size="19" font-weight="500" text-anchor="middle" fill="#f1f5fc">Correct a booking code</text>
+  <rect x="577" y="360" width="325" height="42" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <path d="M600 401l-7 9 21 -9" stroke="#456ca6" stroke-width="1.6" fill="#192e4e"/>
+  <text x="550" y="388" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">03</text>
+  <text x="739" y="388" font-size="19" font-weight="500" text-anchor="middle" fill="#f1f5fc">Change a seat</text>
+  <text x="715" y="435" font-size="19" font-weight="400" text-anchor="middle" fill="#c0cfe2">Up to eight user turns per session</text>
+  <rect x="52" y="466" width="386" height="168" rx="16" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="245" y="500" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Four trace metrics</text>
+  <text x="245" y="531" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Plan quality and adherence</text>
+  <text x="245" y="558" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Completion and step efficiency</text>
+  <path d="M92 576H398" stroke="#317e75" stroke-width="1.4" fill="none"/>
+  <text x="245" y="611" font-size="19" font-weight="600" text-anchor="middle" fill="#57e0cb">Two tool checks · names and inputs</text>
+  <rect x="522" y="466" width="386" height="168" rx="16" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="715" y="500" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Two dialogue metrics</text>
+  <text x="715" y="534" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Did the traveler reach the goal?</text>
+  <text x="715" y="561" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Did each turn stay relevant?</text>
+  <path d="M562 576H868" stroke="#456ca6" stroke-width="1.4" fill="none"/>
+  <text x="715" y="611" font-size="19" font-weight="600" text-anchor="middle" fill="#8eb5ff">Score the complete transcript.</text>
+  <path d="M245 634 V651 Q245 665 260 665 H395 Q410 665 410 679 V686" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(410 696)"/>
+  <path d="M715 634 V651 Q715 665 700 665 H565 Q550 665 550 679 V686" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(550 696)"/>
+  <rect x="232" y="699" width="496" height="59" rx="30" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="278" y="736" font-size="24" font-weight="700" text-anchor="middle" fill="#127b73">{ }</text>
+  <text x="502" y="736" font-size="25" font-weight="700" text-anchor="middle" fill="#10213a">reports/results.json</text>
+  <text x="480" y="803" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">A score of 0.7 passes. The verified flag checks the booking record separately.</text>
+  <text x="480" y="841" font-size="21" font-weight="600" text-anchor="middle" fill="#ffad79">A correct answer can still lack a matching reservation.</text>
+  </g>
+</svg>
