@@ -38,21 +38,7 @@ about a booking.
 | wrong-city | 3 | Calls every expected tool for Rome. Tool correctness passes while argument correctness falls to 0. |
 | wrong-tool | 3 | Quotes a hotel instead of reserving a flight. Only two of three expected tools appear. |
 
-```mermaid
-flowchart LR
-    G[Golden flight request] --> A[Observed travel agent]
-    A --> P[Plan]
-    P --> X[Select tools]
-    X --> T[In-memory fares and reservations]
-    A --> F[Four trace metrics]
-    X --> C[Two component metrics]
-    U[Three traveler personas] --> S[ConversationSimulator]
-    S <--> B[Booking desk]
-    S --> D[Two dialogue metrics]
-    F --> R[JSON report]
-    C --> R
-    D --> R
-```
+![Five booking runs and three simulated conversations feed a JSON report. Booking evidence is checked separately from the metric scores.](docs/architecture.svg)
 
 ## What runs under the hood
 
